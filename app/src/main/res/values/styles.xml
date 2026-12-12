@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="CalcBtnNum">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">72dp</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:backgroundTint">#2A2A2A</item>
+    </style>
+
+    <style name="CalcBtnOp" parent="CalcBtnNum">
+        <item name="android:backgroundTint">#4A4A4A</item>
+    </style>
+
+    <style name="CalcBtnAccent" parent="CalcBtnNum">
+        <item name="android:backgroundTint">#FF9500</item>
+    </style>
+</resources>
